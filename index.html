@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Зонтряд - городская аренда зонтиков у метро, офисов, парков и кафе."
+    />
+    <title>Зонтряд - аренда зонтиков в дождливом городе</title>
+    <link rel="preload" href="assets/rainy-umbrellas-hero.png" as="image" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas class="rain-canvas" id="rainCanvas" aria-hidden="true"></canvas>
+
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="Зонтряд">
+        <span class="brand-mark"></span>
+        <span>Зонтряд</span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#how">Как это работает</a>
+        <a href="#pricing">Тарифы</a>
+        <a href="#stations">Станции</a>
+      </nav>
+      <a class="header-action" href="#pricing">Взять зонт</a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Дождь начался. Зонт уже рядом.</p>
+          <h1 id="hero-title">Аренда зонтиков рядом</h1>
+          <p class="hero-copy">
+            Берите зонт на выходе из метро, у офиса или кафе. Возвращайте в
+            любой удобной точке города, когда дождь закончится.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#stations">Найти станцию</a>
+            <a class="button ghost" href="#pricing">Посчитать аренду</a>
+          </div>
+          <dl class="hero-stats" aria-label="Показатели сервиса">
+            <div>
+              <dt>320+</dt>
+              <dd>станций</dd>
+            </div>
+            <div>
+              <dt>7 мин</dt>
+              <dd>до ближайшей</dd>
+            </div>
+            <div>
+              <dt>24/7</dt>
+              <dd>выдача</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="quick-panel" aria-label="Состояние сервиса">
+        <div class="quick-item">
+          <span class="quick-label">Сейчас</span>
+          <strong>Лёгкий дождь</strong>
+        </div>
+        <div class="quick-item">
+          <span class="quick-label">Свободно</span>
+          <strong>1 842 зонта</strong>
+        </div>
+        <div class="quick-item">
+          <span class="quick-label">Возврат</span>
+          <strong>в любой станции</strong>
+        </div>
+      </section>
+
+      <section class="section how-section" id="how" aria-labelledby="how-title">
+        <div class="section-heading">
+          <p class="eyebrow">Без очередей и залога</p>
+          <h2 id="how-title">Три шага, пока светофор красный</h2>
+        </div>
+        <div class="step-grid">
+          <article class="step-card">
+            <span class="step-number">01</span>
+            <h3>Откройте карту</h3>
+            <p>Станции видны рядом с метро, бизнес-центрами, кампусами и ТЦ.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-number">02</span>
+            <h3>Сканируйте QR</h3>
+            <p>Ячейка откроется сама, а зонт уже будет привязан к поездке.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-number">03</span>
+            <h3>Верните где удобно</h3>
+            <p>Завершите аренду в любой станции и получите чек в приложении.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section pricing-section" id="pricing" aria-labelledby="pricing-title">
+        <div class="section-heading">
+          <p class="eyebrow">Прозрачный тариф</p>
+          <h2 id="pricing-title">Платите только за дождливое время</h2>
+        </div>
+        <div class="pricing-layout">
+          <div class="price-card">
+            <div class="price-topline">
+              <span>Городской</span>
+              <strong>от 49 ₽</strong>
+            </div>
+            <p>
+              Первые 30 минут подходят для дороги от метро до дома или короткой
+              прогулки между встречами.
+            </p>
+            <div class="calculator">
+              <label for="hoursRange">Время аренды: <b id="hoursLabel">2 часа</b></label>
+              <input id="hoursRange" type="range" min="1" max="24" value="2" />
+              <output id="priceOutput" for="hoursRange">89 ₽</output>
+            </div>
+            <a class="button primary full" href="#stations">Выбрать станцию</a>
+          </div>
+          <div class="benefit-list" aria-label="Что входит">
+            <div>
+              <h3>Сухая ручка</h3>
+              <p>Каждый зонт сушится и дезинфицируется перед новой выдачей.</p>
+            </div>
+            <div>
+              <h3>Тихое списание</h3>
+              <p>Аренда закрывается автоматически после возврата в ячейку.</p>
+            </div>
+            <div>
+              <h3>Для команд</h3>
+              <p>Подключение офисов, отелей и кафе к городской сети станций.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section stations-section" id="stations" aria-labelledby="stations-title">
+        <div class="section-heading">
+          <p class="eyebrow">Карта рядом</p>
+          <h2 id="stations-title">Станции там, где дождь застаёт чаще всего</h2>
+        </div>
+        <div class="station-board">
+          <div class="station-map" aria-hidden="true">
+            <span class="pin pin-a"></span>
+            <span class="pin pin-b"></span>
+            <span class="pin pin-c"></span>
+            <span class="pin pin-d"></span>
+            <span class="route-line"></span>
+          </div>
+          <div class="station-list">
+            <article>
+              <span>Метро Садовая</span>
+              <strong>18 зонтов</strong>
+            </article>
+            <article>
+              <span>Башня Север</span>
+              <strong>42 зонта</strong>
+            </article>
+            <article>
+              <span>Парк Речной</span>
+              <strong>11 зонтов</strong>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section partner-section" aria-labelledby="partner-title">
+        <div>
+          <p class="eyebrow">Для мест</p>
+          <h2 id="partner-title">Поставьте станцию у входа</h2>
+        </div>
+        <p>
+          Зонтряд берёт на себя зонты, обслуживание, оплату и возвраты. Вы
+          получаете сухих гостей и аккуратную городскую стойку у двери.
+        </p>
+        <a class="button secondary" href="mailto:hello@zontryad.example">Стать партнёром</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Зонтряд, 2026</span>
+      <a href="#top">Наверх</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
